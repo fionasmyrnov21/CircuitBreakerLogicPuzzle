@@ -1,0 +1,12 @@
+[
+{"name":"Emergency Power","subsystem":"Auxiliary bus","story":"The station went dark at 04:17. One reserve cell still answers. Bring the emergency rail online.","lesson":"Align the copper traces between the cell and the receiver."},
+{"name":"Life Support","subsystem":"Atmosphere control","story":"A garden fan turns once, then stops. Behind the sealed doors, the air scrubbers wait for a closed switch.","lesson":"Close switches to reconnect interrupted air-control buses."},
+{"name":"Communications","subsystem":"Deep-space array","story":"A carrier wave slips through the static. The antenna still remembers the frequency of home.","lesson":"Follow the arrow on each diode and keep fuse input at two units or less."},
+{"name":"Navigation","subsystem":"Orbital guidance","story":"Asterion is drifting out of its survey orbit. The star tracker needs a calibrated signal to see again.","lesson":"Match receiver strength with amplifiers and resistors. Drag marked sliding parts to their berth."},
+{"name":"Research Laboratory","subsystem":"Spectral instruments","story":"The last experiment is still frozen in the buffer. Its spectral instruments speak in two signal families.","lesson":"Convert a round ion signal into a diamond pulse, or a pulse back into an ion."},
+{"name":"Cooling Systems","subsystem":"Thermal exchange","story":"Heat blooms across the sunward hull. Two coolant loops must cross the same service corridor.","lesson":"Cross both signals through an insulated bridge without mixing their channels."},
+{"name":"Engineering Deck","subsystem":"Service interlocks","story":"The repair arms have unfolded. The hangar interlocks still require a valid clearance signal.","lesson":"Use AND for two live inputs and OR for either live input."},
+{"name":"Artificial Intelligence","subsystem":"Reasoning core","story":"A voice returns on the maintenance channel. It asks which of its two memories is real.","lesson":"XOR requires a single live input. NOT listens for silence on a connected line."},
+{"name":"Main Reactor","subsystem":"Reactor containment","story":"The reserve cell has carried us this far. A blue flame waits behind the primary containment glass.","lesson":"Balance signal strength and family before waking the core."},
+{"name":"Station Core","subsystem":"Command network","story":"Every deck is listening. Tie the final command buses together and give Asterion back its orbit.","lesson":"Coordinate logic, crossings and signal conditioning across the command network."}
+]
